@@ -1,0 +1,142 @@
+.main {
+    min-height: 100vh;
+    position: relative;
+    padding-bottom: 80px;
+}
+
+.error {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ef4444;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.error svg {
+    flex-shrink: 0;
+}
+
+.error p {
+    margin: 0;
+    font-weight: 500;
+}
+
+.loadingContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.loadingText {
+    margin-top: 24px;
+    color: var(--text-secondary);
+    font-size: 16px;
+}
+
+.resultsContainer {
+    max-width: 900px;
+    margin: 40px auto 0;
+    animation: fadeIn 0.6s ease-out;
+}
+
+.resultsHeader {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.resultsTitle {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.resultsCount {
+    color: var(--text-secondary);
+    font-size: 16px;
+}
+
+.results {
+    display: flex;
+    flex-direction: column;
+}
+
+.loadMoreContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+    margin-bottom: 40px;
+}
+
+.loadMoreButton {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.noResults {
+    max-width: 500px;
+    margin: 80px auto;
+    text-align: center;
+    color: var(--text-secondary);
+    animation: fadeIn 0.5s ease-out;
+}
+
+.noResults svg {
+    margin-bottom: 24px;
+    opacity: 0.5;
+}
+
+.noResults h3 {
+    font-size: 24px;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+
+.noResults p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 24px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    border-top: 1px solid var(--border);
+}
+
+.footer a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .resultsTitle {
+        font-size: 24px;
+    }
+
+    .resultsCount {
+        font-size: 14px;
+    }
+
+    .loadingContainer {
+        padding: 60px 20px;
+    }
+}
